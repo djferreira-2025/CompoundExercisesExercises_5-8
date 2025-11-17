@@ -7,5 +7,6 @@ public record Interval(double min, double max) {
     boolean contains(double value) {
         return value >= min && value <= max;
     }
+
 }
 

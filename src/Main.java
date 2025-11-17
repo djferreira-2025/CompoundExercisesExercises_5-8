@@ -7,4 +7,5 @@ void main() {
     Interval test = DoubleStats.valueRange(array);
     IO.println("min:" + test.min() + "max:" + test.max());
     IO.println(DoubleStats.count(array,new Interval(1.2,1.3)));
+    IO.println(Arrays.toString(DoubleStats.filter(array, new Interval(1.0, 2.3))));
 }

@@ -48,4 +48,8 @@ public class DoubleStats {
     public static double average(double[] array) {
         return sum(array) / array.length;
     }
+
+    public static Interval valueRange(double[] array) {
+        return new Interval(min(array), max(array));
+    }
 }

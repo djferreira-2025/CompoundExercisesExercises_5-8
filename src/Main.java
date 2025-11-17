@@ -6,4 +6,5 @@ void main() {
     double[] array = new double[] {1.1,2.2,1.5};
     Interval test = DoubleStats.valueRange(array);
     IO.println("min:" + test.min() + "max:" + test.max());
+    IO.println(DoubleStats.count(array,new Interval(1.2,1.3)));
 }

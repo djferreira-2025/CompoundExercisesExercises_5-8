@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class DoubleStats {
     /**
      * Returns the smallest double in the array
@@ -49,7 +51,24 @@ public class DoubleStats {
         return sum(array) / array.length;
     }
 
+    /**
+     *
+     * @param array
+     * @return Returns a new Interval with the min and max of the array
+     */
     public static Interval valueRange(double[] array) {
         return new Interval(min(array), max(array));
     }
+
+    public static int count(double[] array, Interval interval) {
+        int count = 0;
+        for (Double value : array) {
+            if (value >= interval.min() && value <= interval.max()){
+                count ++;
+            }
+        }
+        return count;
+    }
+
+
 }
